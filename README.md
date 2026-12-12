@@ -14,4 +14,4 @@ My primary expertise is in **PHP, Laravel, backend architecture, database design
 
 I enjoy turning complex ideas into well-structured, maintainable, and production-ready software.
 
-**Always learning, building, and solving problems.** 🚀
+**Always learning, building, and solving problems.**🚀
